@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; --paper: #F6FAF5; --ink: #12312B; --link: #256B47; }
+@media (prefers-color-scheme: dark) { :root { --paper: #12242A; --ink: #EAF3EE; --link: #D9F24F; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 ui-rounded, system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+.icon { border-radius: 22px; display: block; }
+h1 { font-size: 40px; line-height: 1.1; }
+h2 { font-size: 22px; margin: 32px 0 4px; }
+p, ul { margin: 8px 0; }
+a { color: var(--link); }
