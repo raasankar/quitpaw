@@ -2,5 +2,5 @@
 
 Support and privacy pages for the UrgePaw iPhone app.
 
-- Help: https://raasankar.github.io/urgepaw/
-- Privacy: https://raasankar.github.io/urgepaw/privacy.html
+- Help: https://raasankar.github.io/quitpaw/
+- Privacy: https://raasankar.github.io/quitpaw/privacy.html
